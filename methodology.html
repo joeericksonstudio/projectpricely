@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://projectpricely.pages.dev/methodology">
+<title>How We Estimate Costs: Methodology &amp; Sources | ProjectPricely</title>
+<meta name="description" content="How ProjectPricely builds its home project cost estimates: the national data sources, regional labor adjustments, calculator model, and update cadence behind every page.">
+<style>
+:root{--ink:#1a2332;--mut:#5b6779;--acc:#0d6e5f;--bg:#f7f6f3;--card:#fff;--line:#e4e1da}
+*{box-sizing:border-box;margin:0}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header.site{background:var(--card);border-bottom:1px solid var(--line);padding:14px 0}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:700;font-size:18px;color:var(--acc);text-decoration:none}
+.crumb{font-size:13px;color:var(--mut);margin:18px 0 6px}
+.crumb a{color:var(--mut)}
+h1{font-size:30px;line-height:1.25;margin:4px 0 6px}
+.sub{color:var(--mut);font-size:16px;margin-bottom:20px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;margin:16px 0}
+h2{font-size:20px;margin-bottom:10px}
+p{margin:8px 0}
+ul{padding-left:20px}ul li{margin:4px 0}
+.srcs a{color:var(--acc)}
+footer.site{color:var(--mut);font-size:12.5px;padding:26px 0 40px;line-height:1.5}
+</style>
+</head><body>
+<header class="site"><div class="wrap"><a class="logo" href="/">ProjectPricely</a></div></header>
+<main class="wrap"><p class="crumb"><a href="/">Home</a> &rsaquo; Methodology</p>
+<h1>How we estimate costs</h1>
+<p class="sub">Every number on ProjectPricely comes from a published source plus a stated adjustment. This page explains the model.</p>
+
+<section><h2>1. National price ranges from published cost guides</h2>
+<p>Each guide starts from national low, average, and high prices published in current cost guides, primarily HomeGuide's 2026 cost series, which aggregates real quotes from its contractor network. The exact guide used is linked in the Sources section at the bottom of every page, so you can check our starting point yourself.</p></section>
+
+<section><h2>2. Regional adjustment by state</h2>
+<p>Labor is the biggest variable in home project pricing, and it varies sharply by state. State pages apply a regional multiplier derived from published regional construction labor indices (calibrated to current data from materialsestimator.com's regional price index), scaled so the multiplier reflects the labor share of a typical project. The multiplier is stated openly on every state page, next to the estimate it produces. It is an editorial estimate: metro areas inside a state can sit well above or below it.</p></section>
+
+<section><h2>3. The calculator model</h2>
+<p>Each calculator multiplies four inputs:</p>
+<ul><li><b>Project size</b> - square feet, linear feet, or unit count, with presets based on typical home sizes from the source data.</li><li><b>National rate</b> - the published low/average/high rate for that service.</li><li><b>Regional adjustment</b> - the state multiplier, stated on the page.</li><li><b>Scope or material factor</b> - a tier selector (for example siding type for painting, or material for gutters) whose factors are derived from the source guide's per-material price ranges.</li></ul>
+<p>The output is a planning range, not a bid. Real quotes depend on your home's condition, access, local codes, and the contractor's schedule.</p></section>
+
+<section><h2>4. What we deliberately don't do</h2>
+<ul><li>We don't sell leads, and no contractor pays to appear here.</li><li>We don't present estimates as quotes. Every page tells you to get written bids from licensed local contractors.</li><li>We don't hide adjustments. If a number on a state page differs from the national figure, the multiplier responsible is printed on that page.</li></ul></section>
+
+<section><h2>5. Updates and corrections</h2>
+<p>Pages are rebuilt as cost guides publish new data and as we add states and services. The site is maintained by Joe Erickson Studio. If a figure looks wrong, the fastest fix starts with the linked source on that page: if the source changed, we re-run the numbers.</p></section>
+
+<section class="srcs"><h2>Primary sources</h2><ul>
+<li><a href="https://homeguide.com/costs" rel="nofollow noopener">HomeGuide cost guides (2026)</a></li>
+<li><a href="https://materialsestimator.com/data/regional-price-index/" rel="nofollow noopener">Regional construction price index (2026)</a></li>
+</ul></section></main>
+<footer class="site"><div class="wrap">Estimates on ProjectPricely combine published national cost guides (linked in each page's Sources) with regional labor adjustments. They are planning figures, not quotes - always get written bids from licensed local contractors. Regional multipliers are editorial estimates and are noted as such.</div></footer>
+</body></html>
